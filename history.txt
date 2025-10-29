@@ -1,0 +1,141 @@
+    1  sudo su
+    2  sudo -i
+    3  apt autoremove
+    4  y
+    5  ssh-keygen
+    6  cat $HOME/.ssh/*.pub
+    7  cd
+    8  mkdir repogit
+    9  cd repogit
+   10  git clone [200~git@github.com:DaniMaigua/TP_AySO.git~
+   11  git clone git@github.com:DaniMaigua/TP_AySO.git
+   12  sudo apt update
+   13  sudo apt install git /y
+   14  sudo apt install git -y
+   15  git clone git@github.com:DaniMaigua/TP_AySO.git
+   16  cd TP_AySO/
+   17  pwd
+   18  |s -|
+   19  ls -l
+   20  os-release
+   21  cat /etc/os-release~
+   22  cat /etc/os/release
+   23  cat /etc/os-release
+   24  man grep
+   25  grep HOME_URL /etc/os-release
+   26  grep https://help.ubuntu.com/etc/os-release
+   27  [200~HOME_URL="https://www.ubuntu.com/"
+   28  grep HOME_URL /etc/os-release
+   29  grep -i Home_url /etc/os-release
+   30  whoami
+   31  echo 
+   32  |
+   33  echo “Dmaigua=$(whoami)” > datos_usuario.txt
+   34  git add.
+   35  git add .
+   36  git add
+   37  git config --global user.email"maiguadaniela@gmail.com"
+   38  git config --global Dmaigua"Tu-Usuario"
+   39  git config --global user.name "Tu-Usuario"
+   40  git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt"
+   41  git config --global user.email "maiguadaniela@gmail.com"
+   42  git config --global user.name "Your Name"
+   43  git config --global user.name "Dani Maigua"
+   44  git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt"
+   45  git status
+   46  git push
+   47  grep "model name" /proc/cpuinfo | head -n1 >> datos_usuarios.txt
+   48  git add .
+   49  git commit -m“feat: Añadiendo información de CPU”
+   50  git commit -m “feat: Añadiendo información de CPU”
+   51  git add
+   52  git add .
+   53  it commit -m “feat: Añadiendo información de CPU”
+   54  git commit -m “feat: Añadiendo información de CPU”
+   55  [200~git commit -m "feat: Añadiendo información de CPU"
+   56  ~git commit -m "feat: Añadiendo información de CPU"
+   57  cat <<EOF >> README.md 
+   58  Alumna: Daniela
+   59  División: 315 Turno: Noche 
+   60  EOF
+   61  cat <<EOF >> README.md 
+   62  Alumna: Daniela
+   63  División: 315 Turno: Noche 
+   64  EOF
+   65  git add README.md datos_usuarios.txt
+   66  git commit -m "ADD: Añadiendo Readme y datos de usuario"
+   67  git push
+   68  histori -a
+   69  history -a
+   70  mkdir repogit
+   71  cd repogit
+   72  del repogit
+   73  cd
+   74  mkdir repogit
+   75  cd
+   76  cd Desktop/
+   77  mkdir LVM
+   78  cd LM/
+   79  cd LVM/
+   80  sudo apt install lvm2
+   81  clear
+   82  lsblk
+   83  sudo fdisk/dev/sdd
+   84  sudo fdisk /dev/sdd
+   85* sudo fdisk /dev/sd
+   86  sudo fdisk /dev/sdb
+   87  clear
+   88  lsblk
+   89  sudo pvcreate /dev/sdb1 /dev/sdc1 /dev/sdd1
+   90  sudo vgcreate nodocentral /dev/sdb1 /dev/sdc1 /dev/sdd1
+   91  sudo lvcreate -L +3G
+   92  sudo lvcreate -L +3G -n sitios nodocentral
+   93  sudo lvcreate -L +5G -n salvas nodocentral
+   94  sudo lvextend -L +1G /dev/nodocentral/sitios
+   95  sudo mkfs.ext4 /dev/nodocentral/sitios
+   96  sudo mkfs.ext4 /dev/nodocentral/salvas
+   97  tree /mnt
+   98  sudo mkdir -p /mnt/{sitios,salvas}
+   99  sudo tree /mnt
+  100  ls -l /mnt
+  101  sudo mount /dev/nodocentral/salvas /mnt/salvas
+  102  sudo mount /dev/nodocentral/sitios /mnt/sitios
+  103  df -h
+  104  sudo echo "Archivo de prueba" > /mnt/sitios/prueba.txt
+  105  sudo chmod 777 /mnt/sitios/
+  106  sudo echo "Archivo de prueba" > /mnt/sitios/prueba.txt
+  107  ls -l /mnt/sitios
+  108  sudo umount /dev/nodocentral/sitios
+  109  sudo umount /dev/nodocentral/salvas
+  110  sudo lvremove /dev/nodocentral/sitios
+  111  sudo lvremove /dev/nodocentral/salvas
+  112  sudo vgremove /dev/nodocentral
+  113  sudo pvremove /dev/sdb1 /dev/sdc1 /dev/sdd1
+  114  sudo fdisk /dev/sdb
+  115  sudo fdisk /dev/sdc
+  116  sudo fdisk /dev/sdd
+  117  lsblk
+  118  sudo fdisk /dev/sdd
+  119  lsblk
+  120  sudo mkfs.ext4 /dev/sdb5
+  121  sudo mkfs.ext4 /dev/sdd5
+  122  sudo mkfs.ext4 /dev/sdd6
+  123* sudo mkfs.ext4 /dev/sdd
+  124  sudo mkfs.ext4 /dev/sdd8
+  125  sudo mkfs.ext4 /dev/sdd9
+  126  sudo mkfs.ext4 /dev/sdd10
+  127  sudo mkdir -p /mnt/p{1..6}
+  128  ls -l /mnt/
+  129  sudo mount /dev/sdb5 /mnt/p1
+  130  sudo mount /dev/sdd5 /mnt/p1
+  131  sudo mount /dev/sdd6 /mnt/p2
+  132  sudo mount /dev/sdd7 /mnt/p3
+  133  sudo mount /dev/sdd8 /mnt/p4
+  134  sudo mount /dev/sdd9 /mnt/p5
+  135  sudo mount /dev/sdd10 /mnt/p6
+  136  git clone https://github.com/DaniMaigua/TP2---ARQySO.git
+  137  git clone https://github.com/DaniMaigua/TP2_AySO.git
+  138  cd TP21 AySO
+  139  ls -l
+  140  cd TP2_AySO/
+  141  history > history.txt
